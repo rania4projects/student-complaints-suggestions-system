@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Complaints & Suggestions</title>
+    <link rel="stylesheet" href="frontend/css/styles.css">
+</head>
+<body>
+    <div id="root"></div>
+
+    <!-- Libraries are stored inside the project (frontend/vendor): no internet or external API is needed. -->
+    <script src="frontend/vendor/react.production.min.js"></script>
+    <script src="frontend/vendor/react-dom.production.min.js"></script>
+    <script src="frontend/vendor/babel.min.js"></script>
+    <script src="frontend/vendor/jquery.min.js"></script>
+
+    <!-- 1. JavaScript OOP classes -->
+    <script type="text/babel" src="frontend/src/classes/User.js"></script>
+    <script type="text/babel" src="frontend/src/classes/Student.js"></script>
+    <script type="text/babel" src="frontend/src/classes/Staff.js"></script>
+    <script type="text/babel" src="frontend/src/classes/Administrator.js"></script>
+    <script type="text/babel" src="frontend/src/classes/StudentRequest.js"></script>
+    <script type="text/babel" src="frontend/src/classes/Complaint.js"></script>
+    <script type="text/babel" src="frontend/src/classes/Suggestion.js"></script>
+    <script type="text/babel" src="frontend/src/classes/Category.js"></script>
+    <script type="text/babel" src="frontend/src/classes/Dashboard.js"></script>
+    <script type="text/babel" src="frontend/src/classes/UiEffects.js"></script>
+
+    <!-- 2. Request processing (JavaScript -> PHP) -->
+    <script type="text/babel" src="frontend/src/services/RequestManager.js"></script>
+
+    <!-- 3. Shared components -->
+    <script type="text/babel" src="frontend/src/components/common.js"></script>
+    <script type="text/babel" src="frontend/src/components/Layout.js"></script>
+
+    <!-- 4. Pages -->
+    <script type="text/babel" src="frontend/src/pages/auth/Auth.js"></script>
+    <script type="text/babel" src="frontend/src/pages/Profile.js"></script>
+    <script type="text/babel" src="frontend/src/pages/student/StudentDashboard.js"></script>
+    <script type="text/babel" src="frontend/src/pages/student/MyRequests.js"></script>
+    <script type="text/babel" src="frontend/src/pages/student/RequestForm.js"></script>
+    <script type="text/babel" src="frontend/src/pages/student/RequestDetails.js"></script>
+    <script type="text/babel" src="frontend/src/pages/student/ViewResponses.js"></script>
+    <script type="text/babel" src="frontend/src/pages/staff/StaffDashboard.js"></script>
+    <script type="text/babel" src="frontend/src/pages/staff/AssignedRequests.js"></script>
+    <script type="text/babel" src="frontend/src/pages/staff/ManageRequest.js"></script>
+    <script type="text/babel" src="frontend/src/pages/admin/AdminDashboard.js"></script>
+    <script type="text/babel" src="frontend/src/pages/admin/ManageUsers.js"></script>
+    <script type="text/babel" src="frontend/src/pages/admin/ManageCategories.js"></script>
+    <script type="text/babel" src="frontend/src/pages/admin/AssignRequests.js"></script>
+    <script type="text/babel" src="frontend/src/pages/admin/AllRequests.js"></script>
+    <script type="text/babel" src="frontend/src/pages/admin/Reports.js"></script>
+    <script type="text/babel" src="frontend/src/pages/admin/SystemSettings.js"></script>
+
+    <!-- 5. Start the SPA -->
+    <script type="text/babel" src="frontend/src/app.js"></script>
+</body>
+</html>
